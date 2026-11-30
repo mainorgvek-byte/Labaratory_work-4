@@ -1,0 +1,1 @@
+from labtogit4.Independentclass import DiscountCalculator
